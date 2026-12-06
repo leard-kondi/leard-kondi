@@ -49,6 +49,16 @@ Private source code and private deployment URLs are not shared.
 
 My live contribution calendar and activity history are available directly below this portfolio on my GitHub profile.
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/leard-kondi/leard-kondi/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/leard-kondi/leard-kondi/output/snake.svg" />
+    <img src="https://raw.githubusercontent.com/leard-kondi/leard-kondi/output/snake.svg" alt="Animated GitHub contribution calendar snake" width="100%" />
+  </picture>
+</div>
+
+<sub>Contribution animation regenerated daily by GitHub Actions.</sub>
+
 ## What I'm exploring
 
 - Product design and intuitive user interfaces
