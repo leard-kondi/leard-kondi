@@ -3,8 +3,6 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/identity-motion.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/identity-motion-light.svg" /><img src="./assets/identity-motion-light.svg" width="100%" alt="Leard Kondi — ideas into interfaces, interfaces into products" /></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-v3.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/terminal-v3-light.svg" /><img src="./assets/terminal-v3-light.svg" width="100%" alt="Animated terminal — turning ideas into products" /></picture>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/laert-kondi/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/leard-kondi)
 
 </div>
 
