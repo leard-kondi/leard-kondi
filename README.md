@@ -15,28 +15,33 @@ My focus is turning ideas into useful digital products, from personal finance an
 
 ## Selected projects
 
-| Project | Focus | Stage |
-| :--- | :--- | :--- |
-| **Balance & Beyond** | Personal finance and wealth management | In development |
-| **LeardOS TV** | Remote-first television experience | Prototype |
-| **W205 MBUX Ultimate** | Mercedes-Benz-inspired Android interface | In development |
-| **Forme Flow Studio** | Digital product exploration | In development |
-| **CarFinder Genius** | Automotive technology | In development |
+<img src="./assets/project-showcase.svg" alt="Selected projects: Balance &amp; Beyond, LeardOS TV, W205 MBUX Ultimate, Forme Flow Studio and CarFinder Genius" width="100%" />
 
-Some projects are developed in private repositories. Source code is not publicly available for those projects.
+Some projects are developed in private repositories; their source code remains private.
 
 ## Technologies & tools
 
-<div align="left">
+<div align="center">
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-1C1C1C?style=for-the-badge&logo=supabase&logoColor=3ECF8E)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+<img src="https://skillicons.dev/icons?i=ts,js,react,html,css,supabase,postgres,github&amp;theme=dark&amp;perline=8" alt="TypeScript, JavaScript, React, HTML, CSS, Supabase, PostgreSQL, GitHub" />
+
+</div>
+
+## GitHub activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=leard-kondi&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api?username=leard-kondi&amp;show_icons=true&amp;theme=default&amp;hide_border=true" alt="GitHub public activity statistics" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=leard-kondi&amp;theme=github-dark&amp;hide_border=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=leard-kondi&amp;theme=github-light&amp;hide_border=true" alt="GitHub contribution activity graph" width="100%" />
+</picture>
+
+[View GitHub contribution history](https://github.com/leard-kondi#contributions)
 
 </div>
 
@@ -46,14 +51,4 @@ Some projects are developed in private repositories. Source code is not publicly
 - Full-stack web applications and database architecture
 - Personal finance tools and automotive technology
 
-## GitHub activity
-
-[View my public repositories and contribution activity](https://github.com/leard-kondi?tab=repositories)
-
----
-
-<div align="center">
-
-**Build with purpose. Keep learning. Keep improving.**
-
-</div>
+<img src="./assets/profile-footer.svg" alt="Build with purpose. Keep learning. Keep improving." width="100%" />
