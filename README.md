@@ -1,16 +1,13 @@
 <div align="center">
 
-<img src="./assets/hero-v3.svg" width="100%" alt="Leard Kondi — entrepreneur and digital product builder" />
-<img src="./assets/terminal-v3.svg" width="100%" alt="Building digital experiences and turning ideas into products" />
+<img src="./assets/identity-motion.svg" width="100%" alt="Leard Kondi — ideas into interfaces, interfaces into products" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/laert-kondi/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/leard-kondi)
 
-**Product thinking. Modern interfaces. Meaningful technology.**
-
 </div>
 
-## 01 / PROJECTS
+## Selected work
 
 <div align="center">
 
@@ -22,7 +19,7 @@
 
 </div>
 
-## 02 / TECH STACK
+## Tools & technologies
 
 <div align="center">
 
@@ -30,18 +27,8 @@
 
 </div>
 
-## 03 / ACTIVITY
-
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/leard-kondi/leard-kondi/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/leard-kondi/leard-kondi/output/snake.svg" />
-  <img src="https://raw.githubusercontent.com/leard-kondi/leard-kondi/output/snake.svg" alt="Animated GitHub contribution calendar" width="100%" />
-</picture>
-
-[Explore my contribution history](https://github.com/leard-kondi#contributions)
+[Development activity](https://github.com/leard-kondi#contributions) · [Connect on LinkedIn](https://www.linkedin.com/in/laert-kondi/)
 
 </div>
-
-<img src="./assets/footer-v3.svg" alt="Build with purpose. Never stop learning." width="100%" />
