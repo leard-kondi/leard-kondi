@@ -21,7 +21,7 @@ My focus is turning ideas into useful digital products, from personal finance an
 <a href="https://leardos-tv.pages.dev/"><img src="./assets/project-tv.svg" width="49%" alt="LeardOS TV — open live browser prototype" /></a>
 <img src="./assets/project-mbux.svg" width="49%" alt="W205 MBUX Ultimate — independent cockpit prototype" />
 <img src="./assets/project-forme.svg" width="49%" alt="Forme Flow Studio — unpublished Pilates website concept" />
-<img src="./assets/project-drive.svg" width="49%" alt="DriveMatch — automotive marketplace MVP" />
+<a href="https://carfinder-genius.lovable.app"><img src="./assets/project-drive.svg" width="49%" alt="DriveMatch — visit automotive marketplace" /></a>
 
 </div>
 
@@ -31,7 +31,7 @@ My focus is turning ideas into useful digital products, from personal finance an
 - **[LeardOS TV — live prototype](https://leardos-tv.pages.dev/):** remote-first TV interface with searchable app library, favourites, themes and control centre. Native Android integration is in development.
 - **W205 MBUX Ultimate:** independent browser cockpit concept with five visual themes, media, navigation and simulated vehicle information. Not OEM software or intended for use while driving.
 - **Forme Flow Studio:** a concept website for a potential boutique Pilates studio, with class discovery and waitlist design. Not an operating studio.
-- **DriveMatch:** UK car marketplace MVP focused on advanced search, car comparisons, seller listings and dealer tools.
+- **[DriveMatch — website](https://carfinder-genius.lovable.app):** UK car marketplace MVP focused on advanced search, car comparisons, seller listings and dealer tools.
 
 Private source code and private deployment URLs are not shared.
 
