@@ -43,6 +43,12 @@ Private source code and private deployment URLs are not shared.
 
 Captured from the public browser prototype on 6 December 2026. Vehicle functions are simulated.
 
+**DriveMatch — automotive marketplace**
+
+[![Live DriveMatch homepage screenshot](./assets/drivematch-preview.jpg)](https://carfinder-genius.lovable.app)
+
+Captured from the public homepage on 6 December 2026.
+
 ## Technologies & tools
 
 <div align="center">
