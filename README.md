@@ -1,6 +1,7 @@
 <div align="center">
 
 <img src="./assets/identity-motion.svg" width="100%" alt="Leard Kondi — ideas into interfaces, interfaces into products" />
+<img src="./assets/terminal-v3.svg" width="100%" alt="Animated terminal — turning ideas into products" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/laert-kondi/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/leard-kondi)
