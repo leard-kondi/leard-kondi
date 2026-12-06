@@ -27,9 +27,3 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,html,css,supabase,postgres,github&amp;theme=dark&amp;perline=8" /><img src="https://skillicons.dev/icons?i=ts,js,react,html,css,supabase,postgres,github&amp;theme=light&amp;perline=8" alt="TypeScript, JavaScript, React, HTML, CSS, Supabase, PostgreSQL, GitHub" /></picture>
 
 </div>
-
-<div align="center">
-
-[Development activity](https://github.com/leard-kondi#contributions) · [Connect on LinkedIn](https://www.linkedin.com/in/laert-kondi/)
-
-</div>
