@@ -35,6 +35,14 @@ My focus is turning ideas into useful digital products, from personal finance an
 
 Private source code and private deployment URLs are not shared.
 
+## Live product preview
+
+**W205 MBUX Ultimate — interactive cockpit prototype**
+
+[![Live W205 cockpit screenshot](./assets/mbux-preview.jpg)](https://w205-mbux-ultimate.pages.dev/)
+
+Captured from the public browser prototype on 6 December 2026. Vehicle functions are simulated.
+
 ## Technologies & tools
 
 <div align="center">
