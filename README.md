@@ -45,21 +45,9 @@ Private source code and private deployment URLs are not shared.
 
 ## GitHub activity
 
-<div align="center">
+[![View contribution history](./assets/activity-link.svg)](https://github.com/leard-kondi#contributions)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=leard-kondi&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true" />
-  <img src="https://github-readme-stats.vercel.app/api?username=leard-kondi&amp;show_icons=true&amp;theme=default&amp;hide_border=true" alt="GitHub public activity statistics" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=leard-kondi&amp;theme=github-dark&amp;hide_border=true" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=leard-kondi&amp;theme=github-light&amp;hide_border=true" alt="GitHub contribution activity graph" width="100%" />
-</picture>
-
-[View GitHub contribution history](https://github.com/leard-kondi#contributions)
-
-</div>
+My live contribution calendar and activity history are available directly below this portfolio on my GitHub profile.
 
 ## What I'm exploring
 
